@@ -21,7 +21,7 @@ app.use("/api/chat", chatRoutes);
 app.use("/api/ai", aiRoutes);
 app.use("/api/payment", paymentRoutes);
 
-app.get('/', (req, res) => {
+app.get('/api/test', (req, res) => {
     res.send('server is running');
 });
 
